@@ -1,0 +1,13 @@
+package by.ibs.ws.personMicroservice;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class PersonMicroserviceApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
